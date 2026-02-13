@@ -1,0 +1,22 @@
+{
+	"name": "quotes-learning",
+	"version": "1.0.0",
+	"description": "A basic REST API framework built with Node.js and Express. This framework provides a solid foundation for building RESTful APIs with proper structure and best practices.",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"start": "node server.js",
+		"dev": "nodemon server.js"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "commonjs",
+	"dependencies": {
+		"dotenv": "^17.2.4",
+		"express": "^5.2.1"
+	},
+	"devDependencies": {
+		"nodemon": "^3.1.11"
+	}
+}
